@@ -17,6 +17,8 @@ body {
 }
 
 .display p {       
+
+    font-family: Comic Sans MS, Comic Sans, cursive;
     margin-right: 20px;
     font-size: 30px;
 }
