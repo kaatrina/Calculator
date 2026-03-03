@@ -1,0 +1,71 @@
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+
+.display {
+    width: 500px;
+    border: 2px solid rgba(111, 111, 218);
+    height: 60px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    border-radius: 20px;
+}
+
+.display p {       
+    margin-right: 20px;
+    font-size: 30px;
+}
+
+main {
+    flex-direction: column;
+    display: flex;
+    width: 500px;
+    gap: 20px;
+}
+
+.blocks {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.btn {
+    font-family: Comic Sans MS, Comic Sans, cursive;
+    width: 112px;
+    height: 60px;
+    font-size: 30px;
+    border-radius: 20px;
+    border: none;
+    background-color: rgba(111, 111, 218, 0.6);
+}
+
+.clear {
+
+    font-size: 20px;
+}
+
+.deli {
+
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+}
+
+.delete {
+    width: 177px;
+}
+
+.result {
+    width: 241px;
+}
+
+h1 {
+    font-family: Comic Sans MS, Comic Sans, cursive;
+    color: rgba(111, 111, 218);
+    font-size: 47px;
+    margin-bottom: 10px;
+}
